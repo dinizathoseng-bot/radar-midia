@@ -20,8 +20,8 @@ body{width:1080px;height:1920px;font-family:'Inter',sans-serif;background:linear
 .chips{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
 .chip{font-size:24px;padding:10px 20px;border-radius:30px;background:#ece4f7;color:#4a2380;font-weight:600}
 .chip.g{background:#d5f5ef;color:#0b6b61}
-.cta{position:absolute;left:88px;bottom:380px;background:#14B8A6;color:#0f2e2b;font-weight:800;font-size:31px;padding:26px 34px;border-radius:22px;max-width:600px;line-height:1.25}
-.mira{position:absolute;right:56px;bottom:290px;width:330px;height:330px}
+.cta{position:absolute;left:88px;bottom:380px;background:#14B8A6;color:#0f2e2b;font-weight:800;font-size:31px;padding:26px 34px;border-radius:22px;max-width:520px;line-height:1.25}
+.mira{position:absolute;right:30px;bottom:240px;width:430px;height:auto;object-fit:contain;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
 </style></head><body>
 <div class="arcs"></div><div class="arcs b"></div><div class="arcs c"></div>
 <div class="top"><div class="logo"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"><path d="M6 30a14 14 0 0 1 28 0"/><path d="M12 30a8 8 0 0 1 16 0"/><circle cx="20" cy="30" r="2" fill="#14B8A6" stroke="#14B8A6"/></svg></div>Radar de Licitações</div>
